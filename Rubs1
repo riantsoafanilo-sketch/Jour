@@ -1,0 +1,22 @@
+Algorithme calcul
+variable a,b,c,d,e,f,g,h,i: réel
+Début
+	ecrire('Votre solde du mois précédent:')
+	lire(a)
+	ecrire('Vos revenus:')
+	lire(b)
+	ecrire('Vos besoins en eau :')
+	lire(c)
+	ecrire('Coût électricité:')
+	lire(d)
+	ecrire('Nourritures:')
+	lire(e)
+	ecrire('Ecole:')
+	lire(f)
+	ecrire('Santé:')
+	lire(g)
+	ecrire('Divers:')
+	lire(h)
+	i<-c+d+e+f+g+h
+	ecrire('TOTAL:',i)
+Fin
